@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dogger - Full Professional Template</title>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700|Playfair+Display:400,700" rel="stylesheet">
+    <style>
+        /* --- GLOBAL STYLES --- */
+        :root {
+            --primary: #f89d13;
+            --dark: #222;
+            --light: #f8f9fa;
+            --grey: #888;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; color: #333; line-height: 1.6; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        a { text-decoration: none; transition: 0.3s; }
+        ul { list-style: none; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 100px 0; }
+        .section-title { text-align: center; margin-bottom: 60px; }
+        .section-title h2 { font-size: 40px; margin-bottom: 10px; }
+        .section-title p { color: var(--grey); max-width: 600px; margin: 0 auto; }
+
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 50px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-size: 24px; font-weight: 800; color: #000; }
+        .logo span { color: var(--primary); }
+        nav ul { display: flex; }
+        nav ul li { margin-left: 30px; }
+        nav ul li a { color: #000; font-weight: 700; font-size: 14px; text-transform: uppercase; }
+        nav ul li a:hover { color: var(--primary); }
+
+        /* --- HERO SECTION --- */
+        #home-section {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; color: #fff; text-align: center;
+        }
+        .hero-text h1 { font-size: 65px; margin-bottom: 20px; }
+        .btn {
+            background: var(--primary); color: #fff; padding: 15px 35px;
+            border-radius: 50px; display: inline-block; font-weight: 700; margin-top: 20px;
+        }
+
+        /* --- ABOUT SECTION --- */
+        .about-flex { display: flex; align-items: center; gap: 50px; }
+        .about-img { flex: 1; }
+        .about-img img { width: 100%; border-radius: 10px; }
+        .about-text { flex: 1; }
+        .about-text h2 { font-size: 35px; margin-bottom: 20px; }
+
+        /* --- SERVICES SECTION --- */
+        #services-section { background: var(--light); }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-item {
+            background: #fff; padding: 40px; border-radius: 5px;
+            text-align: center; transition: 0.3s;
+        }
+        .service-item:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .service-item h3 { margin: 20px 0; color: var(--primary); }
+
+        /* --- TRAINERS SECTION --- */
+        .trainers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .trainer-card { text-align: center; }
+        .trainer-card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+
+        /* --- PRICING SECTION --- */
+        #pricing-section { background: var(--light); }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .price-card {
+            background: #fff; padding: 50px 30px; text-align: center;
+            border-top: 5px solid var(--primary);
+        }
+        .price-card h3 { font-size: 24px; }
+        .price-amount { font-size: 40px; font-weight: 800; margin: 20px 0; }
+        .price-amount span { font-size: 16px; color: var(--grey); }
+
+        /* --- FOOTER --- */
+        footer { background: var(--dark); color: #fff; padding: 80px 0 30px; }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px; margin-bottom: 50px;
+        }
+        .footer-col h4 { margin-bottom: 25px; color: var(--primary); }
+        .footer-bottom { text-align: center; border-top: 1px solid #444; padding-top: 30px; color: var(--grey); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-flex { flex-direction: column; }
+            nav ul { display: none; }
+            .hero-text h1 { font-size: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">DOGGER<span>.</span></a>
+        <ul>
+            <li><a href="#home-section">Home</a></li>
+            <li><a href="#about-section">About</a></li>
+            <li><a href="#trainers-section">Trainers</a></li>
+            <li><a href="#services-section">Services</a></li>
+            <li><a href="#pricing-section">Pricing</a></li>
+            <li><a href="#contact-section">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home-section">
+        <div class="container">
+            <div class="hero-text">
+                <h1>We Care For Your Dog</h1>
+                <p>Providing the best care, training, and love for your furry friends.</p>
+                <a href="#services-section" class="btn">View Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-section">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80" alt="About Us">
+                </div>
+                <div class="about-text">
+                    <h2>We Are Dedicated To Your Dog's Care</h2>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics.</p>
+                    <ul style="margin-top: 20px;">
+                        <li>✅ Professional Dog Walkers</li>
+                        <li>✅ Certified Trainers</li>
+                        <li>✅ 24/7 Emergency Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Everything your dog needs to stay happy and healthy.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>Dog Walking</h3>
+                    <p>Daily walks to keep your dog active and exploring the world safely.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Dog Grooming</h3>
+                    <p>Professional cleaning, hair clipping, and spa treatments for all breeds.</p>
+                </div>
+                <div class="service-item">
+                    <h3>Dog Training</h3>
+                    <p>Expert behavioral training to help your dog learn manners and tricks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expert Trainers</h2>
+                <p>Meet the team that makes the magic happen.</p>
+            </div>
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=400&q=80" alt="Trainer">
+                    <h3>Jessica White</h3>
+                    <p>Dog Behaviorist</p>
+                </div>
+                <div class="trainer-card">
+                    <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=400&q=80" alt="Trainer">
+                    <h3>Matt Cannon</h3>
+                    <p>Lead Trainer</p>
+                </div>
+                <div class="trainer-card">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=400&q=80" alt="Trainer">
+                    <h3>Silvia Todd</h3>
+                    <p>Grooming Specialist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pricing Plans</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Basic</h3>
+                    <div class="price-amount">$47<span>/mo</span></div>
+                    <p>5 Walks Per Month</p>
+                    <p>1 Grooming Session</p>
+                    <a href="#" class="btn">Choose Plan</a>
+                </div>
+                <div class="price-card">
+                    <h3>Premium</h3>
+                    <div class="price-amount">$97<span>/mo</span></div>
+                    <p>Unlimited Walks</p>
+                    <p>Full Grooming & Training</p>
+                    <a href="#" class="btn">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Dogger</h4>
+                    <p>We provide world-class pet care services to ensure your dog lives a long, healthy life.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about-section" style="color:#ccc">About Us</a></li>
+                        <li><a href="#services-section" style="color:#ccc">Services</a></li>
+                        <li><a href="#" style="color:#ccc">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@dogger.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dogger. All Rights Reserved. Made with ❤️ for Dogs.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
